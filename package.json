@@ -1,0 +1,10 @@
+{
+  "name": "mf-safari-tla-repro",
+  "private": true,
+  "workspaces": ["packages/*"],
+  "scripts": {
+    "dev": "npm run dev --workspace=packages/remote & npm run dev --workspace=packages/host",
+    "build": "npm run build --workspace=packages/remote && npm run build --workspace=packages/host",
+    "preview": "npm run preview --workspace=packages/remote & npm run preview --workspace=packages/host"
+  }
+}
